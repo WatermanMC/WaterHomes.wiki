@@ -1,5 +1,13 @@
 # Configuration
 
+### tp-delay
+Bypass permission: `waterhomes.tpdelay.bypass`
+This part you can manage the delay of /home teleportation.
+
+### tp-cooldown
+Bypass permission: `waterhomes.cooldown.bypass`
+This part you can manage the cooldown, to prevent command spam.
+
 ### banned-words
 Bypass permission: `waterhomes.bannedwords.bypass`<br>
 You can list there banned words so players cannot set a home with that name.<br>
