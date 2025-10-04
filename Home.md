@@ -1,1 +1,6 @@
-Welcome to the WaterHomes wiki!
+# Getting Started
+WaterHomes is really just a simple plugin!
+
+Put the WaterHomes jar file into your `/plugins` folder. Then give your server a restart. WaterHomes has a customizable `config.yml` and `messages.yml`.
+
+If you need support, feel free to ask in our [Discord]()!
