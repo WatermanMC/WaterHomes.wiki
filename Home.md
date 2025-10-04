@@ -1,1 +1,1 @@
-Welcome to the WaterHomes wiki!
+## Welcome to the WaterHomes Documentation!
