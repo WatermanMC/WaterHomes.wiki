@@ -13,7 +13,7 @@ Bypass permission: `waterhomes.bannedwords.bypass`<br>
 You can list there banned words so players cannot set a home with that name.<br>
 Regex pattern is allowed.
 
-### home-limits
+### home-group-imits
 Permission: `waterhomes.sethome.<rank>`<br>
 You can limit players how many homes they can make.<br>
 Example: You added "default" section, and set it 2 homes they can make. You should give a user/group a permission: `waterhomes.sethome.default` to take effect.<br>
