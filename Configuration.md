@@ -14,7 +14,7 @@ You can list there banned words so players cannot set a home with that name.<br>
 Regex pattern is allowed.
 
 ### home-group-imits
-Permission: `waterhomes.sethome.<rank>`<br>
+Permission: `waterhomes.sethome.<group>`<br>
 You can limit players how many homes they can make.<br>
 Example: You added "default" section, and set it 2 homes they can make. You should give a user/group a permission: `waterhomes.sethome.default` to take effect.<br>
 **NOTE: This is not automatically assigned in your permissions manager. You have to do it.**
