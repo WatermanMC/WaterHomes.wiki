@@ -2,7 +2,7 @@
 WaterHomes is really just a simple plugin!
 
 ### Requirements
-- **Java version 17 or later**
+- **Java version 21 or later**
 - **PaperMC 1.21+**
 
 ### Instructions
